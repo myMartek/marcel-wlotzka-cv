@@ -210,7 +210,8 @@ function pill(doc, x, y, text, options = {}) {
     doc.roundedRect(x, y, w, h, h / 2).fill(bg);
   });
   doc.roundedRect(x, y, w, h, h / 2).strokeColor(options.border || colors.border).lineWidth(0.5).stroke();
-  doc.fillColor(fg).text(text, x + padX, y + padY - 0.5, { width: w - padX * 2, lineBreak: false });
+  const textOptions = options.noWrap ? { lineBreak: false } : { width: w - padX * 2, lineBreak: false };
+  doc.fillColor(fg).text(text, x + padX, y + padY - 0.5, textOptions);
   return { w, h };
 }
 
@@ -273,6 +274,7 @@ function chipRow(doc, items, x, y, width, options = {}) {
       opacity: options.opacity || 0.86,
       bold: true,
       maxWidth: chipW,
+      noWrap: true,
     });
     cx += chipW + gap;
     rowH = Math.max(rowH, chipH);
@@ -506,7 +508,8 @@ function drawSkills(ctx, startY) {
   const h2 = drawSkillCard(doc, groups[1].group, groups[1].items, M + cardW + gap, y, cardW);
   y += Math.max(h1, h2) + 16;
 
-  const lowerW = (CONTENT_W - gap) / 2;
+  const languageW = lang === 'de' ? 300 : (CONTENT_W - gap) / 2;
+  const hobbiesW = CONTENT_W - gap - languageW;
   const leftItems = t.languages;
   const rightItems = t.hobbies;
   const lowerH = 112;
@@ -518,15 +521,16 @@ function drawSkills(ctx, startY) {
     y = sectionHeader(doc, t, closingEyebrow, closingTitle, M, y);
   }
 
-  glass(doc, M, y, lowerW, lowerH, 16, colors.surface);
+  glass(doc, M, y, languageW, lowerH, 16, colors.surface);
   doc.fillColor(colors.white).font('Helvetica-Bold').fontSize(13)
-    .text(t.sections.languagesTitle, M + 16, y + 18, { width: lowerW - 32 });
-  chipRow(doc, leftItems, M + 16, y + 50, lowerW - 32, { bg: colors.surface2, fg: colors.textSoft, fontSize: 8 });
+    .text(t.sections.languagesTitle, M + 16, y + 18, { width: languageW - 32 });
+  chipRow(doc, leftItems, M + 16, y + 50, languageW - 32, { bg: colors.surface2, fg: colors.textSoft, fontSize: 8 });
 
-  glass(doc, M + lowerW + gap, y, lowerW, lowerH, 16, colors.surface);
+  const hobbiesX = M + languageW + gap;
+  glass(doc, hobbiesX, y, hobbiesW, lowerH, 16, colors.surface);
   doc.fillColor(colors.white).font('Helvetica-Bold').fontSize(13)
-    .text(t.sections.hobbiesTitle, M + lowerW + gap + 16, y + 18, { width: lowerW - 32 });
-  chipRow(doc, rightItems, M + lowerW + gap + 16, y + 50, lowerW - 32, { bg: colors.surface2, fg: colors.textSoft, fontSize: 8 });
+    .text(t.sections.hobbiesTitle, hobbiesX + 16, y + 18, { width: hobbiesW - 32 });
+  chipRow(doc, rightItems, hobbiesX + 16, y + 50, hobbiesW - 32, { bg: colors.surface2, fg: colors.textSoft, fontSize: 8 });
 
   y += lowerH + 30;
   const contactH = 76;
