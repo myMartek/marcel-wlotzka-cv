@@ -25,7 +25,7 @@ const data = {
       tagline: 'IT-Strategie, Architektur und Innovation mit Praxisnähe: von Smart-City-Plattformen über KI und Automatisierung bis zu skalierbaren digitalen Lösungen.',
       highlights: ['Disziplinarische und fachliche Führung', 'IT-Strategie & Architektur', 'SmartCity-Plattform ausgezeichnet mit VKU Innovationspreis 2023', 'Softwareentwicklung, App-Entwicklung & Cloud-nahe Architekturen']
     },
-    stats: [{ label: 'Jahre IT-Erfahrung', value: '18+' }, { label: 'Mainova Stationen', value: '4' }, { label: 'Abschluss', value: 'M.Sc.' }, { label: 'Technologiefelder', value: 'KI · VR · SmartCity' }],
+    stats: [{ label: 'Jahre IT-Erfahrung', value: '19+' }, { label: 'Mainova Stationen', value: '4' }, { label: 'Abschluss', value: 'M.Sc.' }, { label: 'Technologiefelder', value: 'KI · VR · SmartCity' }],
     sections: { profileEyebrow: 'Kurzprofil', profileTitle: 'Profil', profileText: 'Ich verbinde technologische Tiefe mit strategischer Perspektive. Mein Schwerpunkt liegt darauf, neue Technologien für den Unternehmenskontext nutzbar zu machen, Architekturentscheidungen tragfähig zu gestalten und Teams bei der Umsetzung digitaler Lösungen zu befähigen.', experienceEyebrow: 'Werdegang', experienceTitle: 'Beruflicher Werdegang', educationEyebrow: 'Ausbildung', educationTitle: 'Schule & Studium', skillsEyebrow: 'Technologien', skillsTitle: 'Kenntnisse & Technologien', languagesTitle: 'Sprachen', hobbiesTitle: 'Hobbies', searchPlaceholder: 'Stationen, Technologien oder Themen suchen …', contactEyebrow: 'Kontakt', contactTitle: 'Kontakt & Downloads', contactText: 'Gerne per E-Mail oder LinkedIn kontaktieren. Den Lebenslauf gibt es passend zur ausgewählten Sprache als PDF.' },
     filters: { all: 'Alle', leadership: 'Führung', architecture: 'Architektur', development: 'Entwicklung', innovation: 'Innovation' },
     pdf: { de: 'Lebenslauf herunterladen', en: 'Download CV' },
@@ -44,7 +44,7 @@ const data = {
     education: [
       { period: '04/2013 – 08/2018', institution: 'Technische Universität Darmstadt', title: 'Master of Science Informatik mit Anwendungsfach IT-Management', grade: 'Durchschnitt: 1,87', details: ['Schwerpunkte: Data and Knowledge Engineering, Human Computer Systems, Net Centric Systems, Software Engineering', 'Master Thesis: Kontextsensitives Nachschlagen von lexikalisch-semantischen und syntaktischen Angaben in Schreibassistenzsystemen, verfasst in Englisch'] },
       { period: '10/2009 – 04/2013', institution: 'Technische Universität Darmstadt', title: 'Bachelor of Science Informatik', grade: 'Durchschnitt: 2,5', details: ['Bachelor Thesis: Delay-tolerante Datenübertragung in mobilen Sensornetzen, verfasst in Deutsch'] },
-      { period: '1996 – 2009', institution: 'Willibrord Gymnasium Emmerich, NRW', title: 'Abitur', grade: 'Durchschnitt: 2,3', details: ['Abiturfächer: Mathe LK, Geschichte LK, Englisch, Informatik'] }
+      { period: '2000 – 2009', institution: 'Willibrord Gymnasium Emmerich, NRW', title: 'Abitur', grade: 'Durchschnitt: 2,3', details: ['Abiturfächer: Mathe LK, Geschichte LK, Englisch, Informatik'] }
     ],
     skills: [{ group: 'Programmiersprachen', icon: Code2, items: ['Objective-C','Swift','C / C++','C#','Java','JavaScript','TypeScript','PHP','ASP.NET'] }, { group: 'Systeme & Frameworks', icon: Building2, items: ['Linux-Serveradministration','Windows-Serveradministration','Polymer','ReactJS','Vue.js','Symfony','Laravel','Node.js','Chromium Embedded Framework','Immersive Erfahrungen','Gaussian Splats'] }],
     spokenLanguages: ['Deutsch', 'Englisch in Wort und Schrift'], hobbies: [{ label: 'Badminton', icon: Dumbbell }, { label: 'Drohne fliegen', icon: Plane }, { label: 'Gitarre spielen', icon: Guitar }, { label: '3D-Druck', icon: Box }]
@@ -57,7 +57,7 @@ data.en = {
   brand: { sub: 'IT Strategy · Architecture', footer: 'IT Strategy · Architecture · Innovation' },
   unlock: { msg: 'Design palette unlocked — tap the palette icon top right', short: 'Unlocked!' },
   hero: { ...data.de.hero, degree: 'M.Sc. Computer Science', role: 'Head of IT Strategy and Architecture Team', location: 'Groß-Umstadt, Germany', born: 'Born on August 9, 1989 in Goch, Germany', maritalStatus: 'Married, 2 children', tagline: 'IT strategy, architecture and innovation with hands-on depth: from smart-city platforms to AI, automation and scalable digital solutions.', highlights: ['Disciplinary and functional leadership', 'IT strategy & architecture', 'SmartCity platform awarded with the VKU Innovation Award 2023', 'Software development, app development and cloud-adjacent architectures'] },
-  stats: [{ label: 'Years of IT experience', value: '18+' }, { label: 'Mainova roles', value: '4' }, { label: 'Degree', value: 'M.Sc.' }, { label: 'Technology fields', value: 'AI · VR · SmartCity' }],
+  stats: [{ label: 'Years of IT experience', value: '19+' }, { label: 'Mainova roles', value: '4' }, { label: 'Degree', value: 'M.Sc.' }, { label: 'Technology fields', value: 'AI · VR · SmartCity' }],
   sections: { profileEyebrow: 'Profile', profileTitle: 'Profile', profileText: 'I combine technical depth with a strategic perspective. My focus is on making emerging technologies usable in an enterprise context, shaping sustainable architecture decisions and enabling teams to implement digital solutions.', experienceEyebrow: 'Career', experienceTitle: 'Professional Experience', educationEyebrow: 'Education', educationTitle: 'Education', skillsEyebrow: 'Technologies', skillsTitle: 'Skills & Technologies', languagesTitle: 'Languages', hobbiesTitle: 'Hobbies', searchPlaceholder: 'Search roles, technologies or topics …', contactEyebrow: 'Contact', contactTitle: 'Contact & Downloads', contactText: 'Feel free to get in touch by email or LinkedIn. The CV is available as a PDF matching the selected language.' },
   filters: { all: 'All', leadership: 'Leadership', architecture: 'Architecture', development: 'Development', innovation: 'Innovation' },
   pdf: { de: 'Lebenslauf herunterladen', en: 'Download CV' },
@@ -76,7 +76,7 @@ data.en = {
   education: [
     { period:'04/2013 – 08/2018', institution:'Technical University of Darmstadt', title:'Master of Science Computer Science with minor in IT Management', grade:'Grade average: 1.87', details:['Focus areas: Data and Knowledge Engineering, Human Computer Systems, Net Centric Systems, Software Engineering', 'Master thesis: Context-sensitive lookup of lexical-semantic and syntactic information in writing assistance systems, written in English'] },
     { period:'10/2009 – 04/2013', institution:'Technical University of Darmstadt', title:'Bachelor of Science Computer Science', grade:'Grade average: 2.5', details:['Bachelor thesis: Delay-tolerant data transmission in mobile sensor networks, written in German'] },
-    { period:'1996 – 2009', institution:'Willibrord Gymnasium Emmerich, NRW', title:'Abitur / German university entrance qualification', grade:'Grade average: 2.3', details:['Exam subjects: Mathematics advanced course, History advanced course, English, Computer Science'] }
+    { period:'2000 – 2009', institution:'Willibrord Gymnasium Emmerich, NRW', title:'Abitur / German university entrance qualification', grade:'Grade average: 2.3', details:['Exam subjects: Mathematics advanced course, History advanced course, English, Computer Science'] }
   ],
   skills: [{ group: 'Programming Languages', icon: Code2, items: data.de.skills[0].items }, { group: 'Systems & Frameworks', icon: Building2, items: ['Linux server administration','Windows server administration','Polymer','ReactJS','Vue.js','Symfony','Laravel','Node.js','Chromium Embedded Framework','Immersive Experiences','Gaussian Splats'] }],
   spokenLanguages: ['German', 'English spoken and written'], hobbies: [{ label: 'Badminton', icon: Dumbbell }, { label: 'Flying drones', icon: Plane }, { label: 'Playing guitar', icon: Guitar }, { label: '3D printing', icon: Box }]
@@ -1575,7 +1575,7 @@ function KanbanLayout({ t, lang }) {
             <h3>{t.hero.role}</h3>
             <p>{t.sections.profileText}</p>
             <div className="kn-footer">
-              <span className="kn-meta">📅 18+ years</span>
+              <span className="kn-meta">📅 19+ years</span>
               <span className="kn-meta">📎 1</span>
             </div>
           </div>
@@ -1787,7 +1787,7 @@ function ReceiptLayout({ t, lang }) {
         </section>
 
         <p className="rc-line">================================</p>
-        <p className="rc-totals"><span>YEARS OF SERVICE</span><span>{18}+</span></p>
+        <p className="rc-totals"><span>YEARS OF SERVICE</span><span>{19}+</span></p>
         <p className="rc-totals"><span>QUESTIONS ASKED</span><span>∞</span></p>
         <p className="rc-totals rc-grand"><span>TOTAL</span><span>PRICELESS</span></p>
         <p className="rc-line">================================</p>

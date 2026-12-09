@@ -67,7 +67,7 @@ const cv = {
       'Softwareentwicklung, App-Entwicklung & Cloud-nahe Architekturen',
     ],
     stats: [
-      { label: 'Jahre IT-Erfahrung', value: '18+' },
+      { label: 'Jahre IT-Erfahrung', value: '19+' },
       { label: 'Mainova Stationen', value: '4' },
       { label: 'Abschluss', value: 'M.Sc.' },
       { label: 'Technologiefelder', value: 'KI · VR · SmartCity' },
@@ -100,7 +100,7 @@ const cv = {
     education: [
       { period: '04/2013 - 08/2018', institution: 'Technische Universität Darmstadt', title: 'Master of Science Informatik mit Anwendungsfach IT-Management', grade: 'Durchschnitt: 1,87', details: ['Schwerpunkte: Data and Knowledge Engineering, Human Computer Systems, Net Centric Systems, Software Engineering', 'Master Thesis: Kontextsensitives Nachschlagen von lexikalisch-semantischen und syntaktischen Angaben in Schreibassistenzsystemen, verfasst in Englisch'] },
       { period: '10/2009 - 04/2013', institution: 'Technische Universität Darmstadt', title: 'Bachelor of Science Informatik', grade: 'Durchschnitt: 2,5', details: ['Bachelor Thesis: Delay-tolerante Datenübertragung in mobilen Sensornetzen, verfasst in Deutsch'] },
-      { period: '1996 - 2009', institution: 'Willibrord Gymnasium Emmerich, NRW', title: 'Abitur', grade: 'Durchschnitt: 2,3', details: ['Abiturfächer: Mathe LK, Geschichte LK, Englisch, Informatik'] },
+      { period: '2000 - 2009', institution: 'Willibrord Gymnasium Emmerich, NRW', title: 'Abitur', grade: 'Durchschnitt: 2,3', details: ['Abiturfächer: Mathe LK, Geschichte LK, Englisch, Informatik'] },
     ],
     languages: ['Deutsch', 'Englisch in Wort und Schrift'],
     hobbies: ['Badminton', 'Drohne fliegen', 'Gitarre spielen', '3D-Druck'],
@@ -122,7 +122,7 @@ const cv = {
       'Software development, app development and cloud-adjacent architectures',
     ],
     stats: [
-      { label: 'Years of IT experience', value: '18+' },
+      { label: 'Years of IT experience', value: '19+' },
       { label: 'Mainova roles', value: '4' },
       { label: 'Degree', value: 'M.Sc.' },
       { label: 'Technology fields', value: 'AI · VR · SmartCity' },
@@ -155,7 +155,7 @@ const cv = {
     education: [
       { period: '04/2013 - 08/2018', institution: 'Technical University of Darmstadt', title: 'Master of Science Computer Science with minor in IT Management', grade: 'Grade average: 1.87', details: ['Focus areas: Data and Knowledge Engineering, Human Computer Systems, Net Centric Systems, Software Engineering', 'Master thesis: Context-sensitive lookup of lexical-semantic and syntactic information in writing assistance systems, written in English'] },
       { period: '10/2009 - 04/2013', institution: 'Technical University of Darmstadt', title: 'Bachelor of Science Computer Science', grade: 'Grade average: 2.5', details: ['Bachelor thesis: Delay-tolerant data transmission in mobile sensor networks, written in German'] },
-      { period: '1996 - 2009', institution: 'Willibrord Gymnasium Emmerich, NRW', title: 'Abitur / German university entrance qualification', grade: 'Grade average: 2.3', details: ['Exam subjects: Mathematics advanced course, History advanced course, English, Computer Science'] },
+      { period: '2000 - 2009', institution: 'Willibrord Gymnasium Emmerich, NRW', title: 'Abitur / German university entrance qualification', grade: 'Grade average: 2.3', details: ['Exam subjects: Mathematics advanced course, History advanced course, English, Computer Science'] },
     ],
     languages: ['German', 'English spoken and written'],
     hobbies: ['Badminton', 'Flying drones', 'Playing guitar', '3D printing'],
